@@ -2,6 +2,14 @@
 
 A single page that links all one hundred projects, each with a live demo and its own repository.
 
+## Screenshots
+
+### Homepage
+![Homepage](./assets/screenshots/homepage.png)
+
+### Mobile view
+![Mobile view](./assets/screenshots/mobile.png)
+
 ## Features
 
 - All one hundred projects in one searchable grid
